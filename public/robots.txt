@@ -1,0 +1,6 @@
+# Allow all well-behaved crawlers
+User-agent: *
+Disallow:
+
+# Sitemap
+Sitemap: https://downloadablefox.dev/sitemap-index.xml
